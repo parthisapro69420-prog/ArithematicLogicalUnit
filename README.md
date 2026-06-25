@@ -34,6 +34,33 @@ This project implements an 8-bit Arithmetic Logic Unit (ALU) using Verilog, alon
    python main.py
    ```
 
+5. Enter manual binary inputs when prompted:
+
+   ```text
+   Enter opcode (3 bits): 000
+   Enter A (up to 8 bits): 00001010
+   Enter B (up to 8 bits): 00000011
+   ```
+
+   Short binary values are accepted and padded to 8 bits automatically, so `1010`
+   is treated as `00001010`.
+
+   Opcode map:
+
+   ```text
+   000 - ADDITION
+   001 - SUBTRACTION
+   010 - AND
+   100 - OR
+   011 - XOR
+   101 - NAND
+   110 - NOR
+   111 - XNOR
+   ```
+
+   Arithmetic operations also print `carry` and `full`. For addition,
+   `full` is the 9-bit result made from `carry` followed by `Y`.
+
 ## Contributors 👥
 
 - Adarsh
